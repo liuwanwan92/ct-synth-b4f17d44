@@ -1,0 +1,9 @@
+{
+  "name": "${ appName }",
+  "private": true,
+  "dependencies": {
+    "apiprefetch": "~0.6.0",
+    "angular": "1.x",
+    "angular-route": "1.x"
+  }
+}
